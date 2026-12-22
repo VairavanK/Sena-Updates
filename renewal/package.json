@@ -1,0 +1,12 @@
+{
+  "name": "sena-feed-renewal",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": "24.22.3"
+  },
+  "dependencies": {
+    "@tufjs/canonical-json": "2.0.0",
+    "@tufjs/models": "5.0.3"
+  }
+}
