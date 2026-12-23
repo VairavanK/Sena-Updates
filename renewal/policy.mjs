@@ -2,11 +2,11 @@ import { isDeepStrictEqual } from 'node:util';
 
 export const bootstrapDigest = '2cebd4bbab4e3ca13e4904dc0dd0ef04223463f5fc54c3b295e7d09daedf2329';
 export const approvedTarget = {
-  length: 203503534,
-  hashes: { sha256: '8852d72ac41efc2dd71b189e7e3dd17487c9bdc3072de7b12bccce206a1a10a5' },
+  length: 176066006,
+  hashes: { sha256: 'f2807573bb24514f4b88852ca0cea5d7a484e3ba6259d6c77d164816deff1627' },
   custom: {
     product: 'Sena', sku: 'sena-windows-x64', channel: 'pilot', platform: 'win32', arch: 'x64',
-    release: 286, version: '2.8.6', buildId: '9db4894976d8b44d',
+    release: 288, version: '2.8.8', buildId: 'e748bba8ca5bff64',
     minProtocol: 1, maxProtocol: 1, minExtensionVersion: '2.8.4', maxExtensionVersion: '2.8.4',
   },
 };
